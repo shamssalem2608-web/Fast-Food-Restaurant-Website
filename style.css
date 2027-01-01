@@ -1,0 +1,249 @@
+ /* الإعدادات العامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 100px; direction: rtl; }
+body { background: #fffaf2; color: #333; padding-top: 80px; }
+section { width: 100%; padding: 75px 8%; }
+img { max-width: 100%; display: block; }
+.section-title { text-align: center; font-size: 35px; color: #c87920; margin-bottom: 20px; }
+.section-description { text-align: center; margin-bottom: 35px; color: #777; line-height: 1.8; }
+
+/* شريط التنقل */
+.navbar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    background: #1c1c1c;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+.nav-container {
+    width: 94%;
+    margin: auto;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.logo img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
+.nav-links { display: flex; list-style: none; gap: 17px; flex-wrap: wrap; }
+.nav-links a { text-decoration: none; color: #e8c47a; font-size: 15px; transition: 0.3s; }
+.nav-links a:hover,
+.nav-links a.active { color: #fff; }
+
+/* الصفحة الرئيسية */
+.home { min-height: 90vh; display: flex; align-items: center; background: #fff5e5; }
+.main { display: flex; align-items: center; justify-content: space-between; gap: 40px; width: 100%; }
+.men-text { flex: 1; }
+.welcome { color: #c87920; font-weight: bold; font-size: 19px; }
+.men-text h1 { font-size: 45px; color: #222; line-height: 1.5; margin: 15px 0; }
+.men-text p { font-size: 18px; color: #666; line-height: 1.9; margin-bottom: 25px; }
+.main_image { flex: 1; }
+.main_image img { width: 100%; height: 420px; object-fit: cover; border-radius: 18px; }
+.main-btn {
+    display: inline-block;
+    background: #c87920;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+.main-btn:hover { background: #995916; transform: translateY(-3px); }
+.secondary-btn { background: #333; margin-right: 8px; }
+.secondary-btn:hover { background: #555; }
+
+/* من نحن */
+.about { background: white; }
+.about_main { display: flex; align-items: center; gap: 50px; }
+.about_main .image,
+.about_text { flex: 1; }
+.about_main .image img { width: 100%; height: 350px; object-fit: cover; border-radius: 15px; }
+.about_text h3 { font-size: 28px; margin-bottom: 20px; color: #222; }
+.about_text p { font-size: 17px; line-height: 2; color: #666; margin-bottom: 25px; }
+
+/* قائمة الطعام */
+.menu { background: #fffaf2; }
+.menu_box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.menu_card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.menu_card:hover { transform: translateY(-8px); }
+.menu_card img { width: 100%; height: 210px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; }
+.menu_card h3 { font-size: 23px; color: #222; margin-bottom: 10px; }
+.menu_card p { color: #777; line-height: 1.7; margin-bottom: 12px; }
+.menu_card .price { color: #c87920; font-weight: bold; font-size: 21px; }
+
+/* العروض الخاصة */
+.offers { background: #fff; }
+.offers-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.offer-card {
+    background: #fff8ec;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.offer-card:hover { transform: translateY(-7px); }
+.offer-card img { width: 100%; height: 260px; object-fit: cover; }
+.offer-info { padding: 20px; text-align: center; }
+.offer-label {
+    display: inline-block;
+    background: #c87920;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.offer-info h3 { font-size: 23px; margin-bottom: 10px; }
+.offer-info p { color: #777; line-height: 1.8; margin-bottom: 18px; }
+
+/* وجبات الكومبو */
+.combo { background: #fff3df; }
+.combo-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.combo-card {
+    background: white;
+    padding: 18px;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.combo-card:hover { transform: translateY(-7px); }
+.combo-card img { width: 100%; height: 260px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; }
+.combo-card h3 { font-size: 22px; margin-bottom: 10px; }
+.combo-card p { color: #777; line-height: 1.8; margin-bottom: 12px; }
+.combo-card .price { color: #c87920; font-size: 22px; font-weight: bold; }
+
+/* معرض الصور */
+.gallery { background: white; }
+.gallery_image_box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.gallery_image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #222;
+    min-height: 250px;
+}
+.gallery_image img { width: 100%; height: 280px; object-fit: cover; transition: 0.4s; }
+.gallery_image:hover img { transform: scale(1.08); opacity: 0.65; }
+.gallery_info {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    padding: 20px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+}
+.gallery_info h3 { color: #e0b34c; margin-bottom: 8px; font-size: 21px; }
+.gallery_info p { font-size: 14px; }
+
+/* الفروع */
+.branches { background: #fff8ec; }
+.branches-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+.branch-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 13px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.branch-card:hover { transform: translateY(-6px); }
+.branch-icon { font-size: 38px; margin-bottom: 15px; }
+.branch-card h3 { color: #c87920; font-size: 23px; margin-bottom: 12px; }
+.branch-card p { color: #777; line-height: 1.8; margin-bottom: 12px; }
+.branch-card span { color: #333; font-weight: bold; }
+.branch-card address { font-style: normal; color: #777; margin: 12px 0; }
+
+/* التواصل */
+.Contact { background: #fff; }
+.contact-container { max-width: 650px; margin: auto; }
+#contact-form { display: flex; flex-direction: column; gap: 15px; }
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 16px;
+    outline: none;
+}
+#contact-form input:focus,
+#contact-form textarea:focus { border-color: #c87920; }
+#contact-form textarea { min-height: 140px; resize: vertical; }
+.input_btn {
+    background: #c87920;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.input_btn:hover { background: #995916; }
+
+/* التذييل */
+.footer { background: #1c1c1c; color: white; padding: 45px 8% 20px; }
+.footer-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 30px; }
+.footer h3 { color: #d6a63b; margin-bottom: 15px; }
+.footer p { color: #ccc; line-height: 2; }
+.footer a { display: block; color: #ccc; text-decoration: none; margin-bottom: 10px; }
+.footer a:hover { color: #d6a63b; }
+.copyright { text-align: center; border-top: 1px solid #444; padding-top: 20px; }
+
+/* الشاشات المتوسطة */
+@media (max-width: 1000px) {
+    .nav-links { gap: 10px; }
+    .nav-links a { font-size: 13px; }
+    .menu_box,
+    .gallery_image_box,
+    .offers-container,
+    .combo-container { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* الهواتف */
+@media (max-width: 600px) {
+    body { padding-top: 130px; }
+    section { padding: 50px 5%; }
+    .nav-container { flex-direction: column; padding: 10px 0; gap: 12px; }
+    .nav-links { gap: 12px; justify-content: center; }
+    .nav-links a { font-size: 12px; }
+    .main,
+    .about_main { flex-direction: column; }
+    .men-text h1 { font-size: 30px; }
+    .main_image img,
+    .about_main .image img { height: 260px; }
+    .menu_box,
+    .gallery_image_box,
+    .offers-container,
+    .combo-container,
+    .branches-container,
+    .footer-container { grid-template-columns: 1fr; }
+    .section-title { font-size: 29px; }
+    .secondary-btn { margin-top: 12px; }
+    .offer-card img,
+    .combo-card img { height: 230px; }
+}

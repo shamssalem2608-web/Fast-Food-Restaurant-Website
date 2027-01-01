@@ -1,0 +1,276 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم الطعام الشهي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- شريط التنقل -->
+<header class="navbar">
+    <div class="nav-container">
+        <a href="#Home" class="logo">
+            <img src="images/logo.jpeg" alt="شعار المطعم">
+        </a>
+        <nav aria-label="التنقل الرئيسي">
+            <ul class="nav-links">
+                <li><a href="#Home" class="active">الرئيسية</a></li>
+                <li><a href="#About">من نحن</a></li>
+                <li><a href="#Menu">القائمة</a></li>
+                <li><a href="#Offers">العروض</a></li>
+                <li><a href="#Combo">الكومبو</a></li>
+                <li><a href="#Gallery">المعرض</a></li>
+                <li><a href="#Branches">فروعنا</a></li>
+                <li><a href="#Contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<!-- الرئيسية -->
+<section class="home" id="Home">
+    <div class="main">
+        <div class="men-text">
+            <span class="welcome">أهلاً بكم في مطعمنا</span>
+            <h1>
+                ألذ الوجبات<br>
+                في انتظارك!
+            </h1>
+            <p>
+                نقدم لكم أشهى وجبات البرغر والبيتزا
+                والسندويشات والوجبات السريعة،
+                بمكونات طازجة ومذاق لا يُنسى.
+            </p>
+            <a href="#Menu" class="main-btn">اكتشف قائمتنا</a>
+            <a href="#Offers" class="main-btn secondary-btn">اكتشف عروضنا</a>
+        </div>
+        <div class="main_image">
+            <img src="images/main_imge.jpg" alt="وجبة من المطعم">
+        </div>
+    </div>
+</section>
+
+<!-- من نحن -->
+<section class="about" id="About">
+    <h2 class="section-title">من نحن</h2>
+    <div class="about_main">
+        <div class="image">
+            <img src="images/Food-Plate.jpg" alt="طبق من المطعم">
+        </div>
+        <div class="about_text">
+            <h3>لماذا تختار مطعمنا؟</h3>
+            <p>
+                نحن في مطعم الطعام الشهي نهتم بتقديم
+                أشهى الوجبات السريعة بأفضل جودة،
+                ونسعى دائماً لتوفير تجربة مميزة
+                من خلال الطعام الطازج والخدمة الممتازة.
+            </p>
+            <a href="#Menu" class="main-btn">تصفح القائمة</a>
+        </div>
+    </div>
+</section>
+
+<!-- قائمة الطعام -->
+<section class="menu" id="Menu">
+    <h2 class="section-title">قائمة الطعام</h2>
+    <p class="section-description">اكتشف مجموعة متنوعة من أشهى وجباتنا</p>
+    <div class="menu_box" id="menu-dynamic-container"></div>
+</section>
+
+<!-- العروض الخاصة -->
+<section class="offers" id="Offers">
+    <h2 class="section-title">العروض الخاصة</h2>
+    <p class="section-description">استمتع بعروضنا المميزة ووجباتنا الشهية</p>
+    <div class="offers-container">
+        <div class="offer-card">
+            <img src="images/double-burger-meal2.jpg" alt="عرض البرغر">
+            <div class="offer-info">
+                <span class="offer-label">عرض مميز</span>
+                <h3>عرض البرغر</h3>
+                <p>وجبة برغر شهية مع البطاطا والمشروب.</p>
+                <a href="#Combo" class="main-btn">اكتشف العرض</a>
+            </div>
+        </div>
+        <div class="offer-card">
+            <img src="images/cheese-pizza.jpg" alt="عرض البيتزا">
+            <div class="offer-info">
+                <span class="offer-label">اختيار مميز</span>
+                <h3>عرض البيتزا</h3>
+                <p>بيتزا بالجبنة بمذاق رائع.</p>
+                <a href="#Menu" class="main-btn">تصفح القائمة</a>
+            </div>
+        </div>
+        <div class="offer-card">
+            <img src="images/club-sandwich2.jpg" alt="عرض الساندويش">
+            <div class="offer-info">
+                <span class="offer-label">وجبة شهية</span>
+                <h3>عرض الساندويش</h3>
+                <p>ساندويش طازج ومميز لعشاق النكهات.</p>
+                <a href="#Menu" class="main-btn">تصفح القائمة</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- وجبات الكومبو -->
+<section class="combo" id="Combo">
+    <h2 class="section-title">وجبات الكومبو</h2>
+    <p class="section-description">وجبات متكاملة تجمع بين الطعم والجودة</p>
+    <div class="combo-container">
+        <div class="combo-card">
+            <img src="images/double-burger-meal.jpg" alt="كومبو برغر">
+            <h3>كومبو البرغر</h3>
+            <p>برغر + بطاطا مقلية + مشروب</p>
+            <span class="price">25 شيكل</span>
+        </div>
+        <div class="combo-card">
+            <img src="images/crispy-platter.jpg" alt="كومبو كرسبي">
+            <h3>كومبو الكرسبي</h3>
+            <p>قطع دجاج مقرمشة + بطاطا + مشروب</p>
+            <span class="price">30 شيكل</span>
+        </div>
+        <div class="combo-card">
+            <img src="images/cheese-pizza.jpg" alt="كومبو بيتزا">
+            <h3>كومبو البيتزا</h3>
+            <p>بيتزا بالجبنة + مشروب</p>
+            <span class="price">28 شيكل</span>
+        </div>
+    </div>
+</section>
+
+<!-- معرض الصور -->
+<section class="gallery" id="Gallery">
+    <h2 class="section-title">معرض الصور</h2>
+    <div class="gallery_image_box">
+        <div class="gallery_image">
+            <img src="images/gallary_1.jpg" alt="أطباق مميزة">
+            <div class="gallery_info">
+                <h3>أطباق مميزة</h3>
+                <p>نكهات شهية وتجربة رائعة.</p>
+            </div>
+        </div>
+        <div class="gallery_image">
+            <img src="images/gallary_2.jpeg" alt="وجبات طازجة">
+            <div class="gallery_info">
+                <h3>وجبات طازجة</h3>
+                <p>نقدم لكم أشهى الوجبات.</p>
+            </div>
+        </div>
+        <div class="gallery_image">
+            <img src="images/gallary_3.jpg" alt="طعام لذيذ">
+            <div class="gallery_info">
+                <h3>طعام لذيذ</h3>
+                <p>جودة ومذاق في كل طبق.</p>
+            </div>
+        </div>
+        <div class="gallery_image">
+            <img src="images/gallary_4.jpg" alt="اختيارات متنوعة">
+            <div class="gallery_info">
+                <h3>اختيارات متنوعة</h3>
+                <p>خيارات تناسب جميع الأذواق.</p>
+            </div>
+        </div>
+        <div class="gallery_image">
+            <img src="images/gallary_5.jpeg" alt="أجواء مميزة">
+            <div class="gallery_info">
+                <h3>أجواء مميزة</h3>
+                <p>استمتع بتجربة طعام مختلفة.</p>
+            </div>
+        </div>
+        <div class="gallery_image">
+            <img src="images/gallary_6.jpg" alt="نكهات شهية">
+            <div class="gallery_info">
+                <h3>نكهات شهية</h3>
+                <p>نحرص على رضاكم دائماً.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- الفروع -->
+<section class="branches" id="Branches">
+    <h2 class="section-title">فروعنا</h2>
+    <p class="section-description">نسعد بزيارتكم في فروع مطعم الطعام الشهي</p>
+    <div class="branches-container">
+        <div class="branch-card">
+            <div class="branch-icon">📍</div>
+            <h3>الفرع الرئيسي</h3>
+            <p>الموقع الرئيسي لمطعم الطعام الشهي</p>
+            <span>للاستفسار: 000000000</span>
+            <address>غزة، اكتب عنوان الفرع هنا</address>
+            <a class="main-btn" target="_blank" rel="noopener"
+                href="https://www.google.com/maps/search/?api=1&query=Gaza">اعرض على الخريطة</a>
+        </div>
+        <div class="branch-card">
+            <div class="branch-icon">📍</div>
+            <h3>الفرع الثاني</h3>
+            <p>فرع إضافي لخدمتكم بشكل أفضل</p>
+            <span>للاستفسار: 000000000</span>
+            <address>غزة، اكتب عنوان الفرع هنا</address>
+            <a class="main-btn" target="_blank" rel="noopener"
+                href="https://www.google.com/maps/search/?api=1&query=Gaza">اعرض على الخريطة</a>
+        </div>
+    </div>
+</section>
+
+<!-- التواصل -->
+<section class="Contact" id="Contact">
+    <h2 class="section-title">تواصل معنا</h2>
+    <p class="section-description">يسعدنا استقبال رسائلكم واستفساراتكم</p>
+    <div class="contact-container">
+        <form id="contact-form">
+            <input type="text" id="userName" aria-label="الاسم الكامل"
+                placeholder="الاسم الكامل" required>
+            <input type="email" id="userEmail" aria-label="البريد الإلكتروني"
+                placeholder="البريد الإلكتروني" required>
+            <input type="tel" id="userPhone" aria-label="رقم الهاتف"
+                placeholder="رقم الهاتف" required>
+            <input type="text" id="userAddress" aria-label="العنوان"
+                placeholder="العنوان" required>
+            <textarea id="userMessage" aria-label="رسالتك"
+                placeholder="اكتب رسالتك هنا" required></textarea>
+            <button type="submit" class="input_btn">إرسال الرسالة</button>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<!-- التذييل -->
+<footer class="footer">
+    <div class="footer-container">
+        <div>
+            <h3>مطعم الطعام الشهي</h3>
+            <p>أشهى الوجبات السريعة بأفضل جودة.</p>
+        </div>
+        <div>
+            <h3>روابط سريعة</h3>
+            <a href="#Home">الرئيسية</a>
+            <a href="#About">من نحن</a>
+            <a href="#Menu">القائمة</a>
+            <a href="#Offers">العروض</a>
+            <a href="#Combo">الكومبو</a>
+            <a href="#Gallery">المعرض</a>
+            <a href="#Branches">فروعنا</a>
+            <a href="#Contact">تواصل معنا</a>
+        </div>
+        <div>
+            <h3>تواصل معنا</h3>
+            <p>الهاتف: 000000000</p>
+            <p>البريد: info@example.com</p>
+        </div>
+    </div>
+    <p class="copyright">جميع الحقوق محفوظة © مطعم الطعام الشهي</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
